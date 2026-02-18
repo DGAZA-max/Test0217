@@ -31,7 +31,9 @@ public class UserService {
                 savedUser.getId(),
                 savedUser.getName(),
                 savedUser.getEmail(),
-                savedUser.getAddress()
+                savedUser.getAddress(),
+                savedUser.getCreatedAt(),
+                savedUser.getModifiedAt()
         );
     }
 
@@ -91,7 +93,9 @@ public class UserService {
                 user.getId(),
                 user.getName(),
                 user.getEmail(),
-                user.getAddress()
+                user.getAddress(),
+                user.getCreatedAt(),
+                user.getModifiedAt()
         );
     }
 

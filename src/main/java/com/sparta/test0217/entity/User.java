@@ -5,14 +5,13 @@ import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import org.hibernate.Length;
 
 @Getter // 데이터를 외부로 전달하기 위한 롬복 어노테이션
 @Entity // 엔티티 클래스임을 알림
 @Table(name = "name") // 테이블 이름을 지정해줌
 @NoArgsConstructor(access = AccessLevel.PROTECTED) // 기본 생성자로 만들어주고 수정 못하게 막음
 
-public class User {
+public class User extends BaseEntity{
 
     @Id  // = PK
     @GeneratedValue(strategy = GenerationType.IDENTITY) // 자동 번호 생성
